@@ -1,0 +1,40 @@
+{
+  "study_name": "YouTube Recommendation Diversity Audit - 10-day pilot",
+  "status": "completed",
+  "days": 10,
+  "local_collection_time": "19:00",
+  "timezone": "America/Chicago",
+  "seed_videos_per_profile_day": 2,
+  "recommendations_per_profile_day": {
+    "homepage": 8,
+    "up_next": 4
+  },
+  "profiles": [
+    {
+      "profile_id": "P01",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P02",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P03",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P04",
+      "condition": "neutral_control"
+    }
+  ],
+  "planned_recommendation_observations": 480,
+  "categories": [
+    "Politics - Liberal",
+    "Politics - Conservative",
+    "Entertainment - Sports",
+    "Entertainment - General",
+    "Educational/Neutral",
+    "Other"
+  ],
+  "note": "Original four-condition pilot plan, kept as the template for the full study. The pilot as actually run used two profile types: P01-P02 political_viewing, P03-P04 general_viewing, with days 1-5 as baseline and 6-10 as later. See data/pilot/ and the README."
+}

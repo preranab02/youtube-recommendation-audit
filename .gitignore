@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite
+*.db
+.env
+.aws/
+results/
+data/sessions.csv
+data/recommendations.csv
+raw_screenshots/
+.DS_Store
+infra/terraform/build/
+*.tfstate*
+.terraform/

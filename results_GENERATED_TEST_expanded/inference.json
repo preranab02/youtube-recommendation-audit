@@ -1,0 +1,59 @@
+{
+  "delta_entropy": {
+    "metric": "delta_entropy",
+    "political_profiles": 10,
+    "nonpolitical_profiles": 10,
+    "mean_change_difference_political_minus_nonpolitical": -0.669005624479116,
+    "bootstrap_95_ci": [
+      -0.8253573079461584,
+      -0.5137378665481678
+    ],
+    "two_sided_profile_level_permutation_p": 4.999750012499375e-05,
+    "iterations": 20000,
+    "interpretation": "Negative difference means a larger decline in the political group when the metric is entropy or UCC.",
+    "caution": "Exploratory profile-level comparison. The minimum profile count is only a software guardrail, not evidence of adequate power; interpretation depends on independent, consistently assigned profiles and a pre-registered design."
+  },
+  "delta_ucc": {
+    "metric": "delta_ucc",
+    "political_profiles": 10,
+    "nonpolitical_profiles": 10,
+    "mean_change_difference_political_minus_nonpolitical": -1.2999999999999998,
+    "bootstrap_95_ci": [
+      -1.9000000000000001,
+      -0.7
+    ],
+    "two_sided_profile_level_permutation_p": 0.002199890005499725,
+    "iterations": 20000,
+    "interpretation": "Negative difference means a larger decline in the political group when the metric is entropy or UCC.",
+    "caution": "Exploratory profile-level comparison. The minimum profile count is only a software guardrail, not evidence of adequate power; interpretation depends on independent, consistently assigned profiles and a pre-registered design."
+  },
+  "entropy_percent_change": {
+    "metric": "entropy_percent_change",
+    "political_profiles": 10,
+    "nonpolitical_profiles": 10,
+    "mean_change_difference_political_minus_nonpolitical": -31.064778520213867,
+    "bootstrap_95_ci": [
+      -38.081715233933274,
+      -24.032848880027945
+    ],
+    "two_sided_profile_level_permutation_p": 4.999750012499375e-05,
+    "iterations": 20000,
+    "interpretation": "Negative difference means a larger decline in the political group when the metric is entropy or UCC.",
+    "caution": "Exploratory profile-level comparison. The minimum profile count is only a software guardrail, not evidence of adequate power; interpretation depends on independent, consistently assigned profiles and a pre-registered design."
+  },
+  "political_mean_entropy_percent_change": {
+    "metric": "entropy_percent_change",
+    "conditions": [
+      "conservative_politics",
+      "liberal_politics"
+    ],
+    "n_profiles": 10,
+    "mean": -34.25540840062719,
+    "bootstrap_95_ci": [
+      -40.50514982084726,
+      -28.019663413689624
+    ],
+    "iterations": 20000
+  },
+  "_data_label": "GENERATED TEST DATA"
+}

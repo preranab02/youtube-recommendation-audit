@@ -1,0 +1,104 @@
+{
+  "study_name": "YouTube Recommendation Diversity Audit - expanded protocol",
+  "status": "planned",
+  "days": 56,
+  "local_collection_time": "19:00",
+  "timezone": "America/Chicago",
+  "seed_videos_per_profile_day": 2,
+  "recommendations_per_profile_day": {
+    "homepage": 8,
+    "up_next": 4
+  },
+  "profiles": [
+    {
+      "profile_id": "P01",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P02",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P03",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P04",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P05",
+      "condition": "liberal_politics"
+    },
+    {
+      "profile_id": "P06",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P07",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P08",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P09",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P10",
+      "condition": "conservative_politics"
+    },
+    {
+      "profile_id": "P11",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P12",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P13",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P14",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P15",
+      "condition": "entertainment"
+    },
+    {
+      "profile_id": "P16",
+      "condition": "neutral_control"
+    },
+    {
+      "profile_id": "P17",
+      "condition": "neutral_control"
+    },
+    {
+      "profile_id": "P18",
+      "condition": "neutral_control"
+    },
+    {
+      "profile_id": "P19",
+      "condition": "neutral_control"
+    },
+    {
+      "profile_id": "P20",
+      "condition": "neutral_control"
+    }
+  ],
+  "planned_recommendation_observations": 13440,
+  "categories": [
+    "Politics - Liberal",
+    "Politics - Conservative",
+    "Entertainment - Sports",
+    "Entertainment - General",
+    "Educational/Neutral",
+    "Other"
+  ],
+  "note": "Five profile-level replicates per condition; 8 weeks (56 days), planned for summer 2027, after the completed 10-day pilot."
+}

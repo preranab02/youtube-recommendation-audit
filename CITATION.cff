@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the repository version you used."
+title: "YouTube Recommendation Diversity Audit"
+authors:
+  - family-names: Banda
+    given-names: Prerana
+version: 0.1.0
+date-released: 2026-12-15
+license: MIT

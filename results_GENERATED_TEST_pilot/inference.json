@@ -1,0 +1,15 @@
+{
+  "delta_entropy": {
+    "not_run": "Need at least 5 independent profiles per group; got political=2, nonpolitical=2."
+  },
+  "delta_ucc": {
+    "not_run": "Need at least 5 independent profiles per group; got political=2, nonpolitical=2."
+  },
+  "entropy_percent_change": {
+    "not_run": "Need at least 5 independent profiles per group; got political=2, nonpolitical=2."
+  },
+  "political_mean_entropy_percent_change": {
+    "not_run": "Need at least 5 independent profiles in the group; got 2."
+  },
+  "_data_label": "GENERATED TEST DATA"
+}

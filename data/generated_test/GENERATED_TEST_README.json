@@ -1,0 +1,7 @@
+{
+  "LABEL": "GENERATED TEST DATA - NOT REAL OBSERVATIONS",
+  "seed": 2026,
+  "pilot_observations": 480,
+  "expanded_observations": 13440,
+  "unique_video_ids_expanded_and_pilot": 16240
+}

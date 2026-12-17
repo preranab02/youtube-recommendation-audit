@@ -1,0 +1,12 @@
+{
+  "n_observations": 480,
+  "n_profiles": 4,
+  "n_unique_video_ids": 192,
+  "raw_agreement": 0.7791666666666667,
+  "cohens_kappa": 0.7321160619797508,
+  "group_mean_entropy_pct_change": {
+    "general_viewing": 10.39832063651398,
+    "political_viewing": -20.37246501101544
+  },
+  "note": "Descriptive only: two profiles per group, so no inference is reported."
+}
